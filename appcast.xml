@@ -3,13 +3,13 @@
     <channel>
         <title>Continuum</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Sat, 09 May 2026 16:48:34 -0500</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.2</title>
+            <pubDate>Sat, 09 May 2026 17:18:28 -0500</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/sizzune/continuum-updates/main/Continuum-1.0.1-build-2.zip" length="2668169" type="application/octet-stream" sparkle:edSignature="jFk5Utnl9ZNUo2NlMgXj2Uz1gmDZKGkkigbpIkfH7LMIDGPxooVCYZY93WvmfyLoVzDhZYEIIpmQ3CzAlTCQAw=="/>
+            <enclosure url="https://raw.githubusercontent.com/sizzune/continuum-updates/main/Continuum-1.0.2-build-3.zip" length="2633565" type="application/octet-stream" sparkle:edSignature="wYJLl4hy2i2xis8fDkE6UGs9ZlctNxs6tMPKbqQHqeMa0gFXGX0SoFyN1UESX+5Bqmi4xFSSGMoChzuMvYemAw=="/>
         </item>
     </channel>
 </rss>
